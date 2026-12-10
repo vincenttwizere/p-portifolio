@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=24&amp;pause=1200&amp;color=3B82F6&amp;center=true&amp;vCenter=true&amp;width=700&amp;lines=Full-Stack+Developer;React+%26+Three.js+Enthusiast;Business+Coach+for+Young+Entrepreneurs" alt="Typing animation displaying Vincent Twizere's roles">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=24&amp;pause=1200&amp;color=3B82F6&amp;center=true&amp;vCenter=true&amp;width=700&amp;lines=Full-Stack+Developer;React+%26+Three.js+Enthusiast" alt="Typing animation displaying Vincent Twizere's roles">
 </p>
 
 <p align="center">
