@@ -1,95 +1,114 @@
-# Vincent's Portfolio
+# Vincent Twizere - Personal Portfolio
 
-A modern, responsive portfolio website built with React and Vite, featuring a beautiful UI with smooth animations and dark mode support.
+A modern, responsive personal portfolio showcasing Vincent Twizere's profile, technical skills, featured work, and contact information.
 
-## 🌟 Features
+## Overview
 
-- **Responsive Design**: Fully responsive layout that works seamlessly on desktop, tablet, and mobile devices
-- **Dark/Light Mode**: Toggle between dark and light themes with smooth transitions
-- **Modern UI Elements**:
-  - Animated navigation with scroll-aware behavior
-  - Orbiting skill icons with interactive hover effects
-  - Smooth page transitions and micro-interactions
-  - Framer Motion animations throughout the site
+The portfolio is built as a single-page application with smooth navigation, animated interfaces, a persistent light/dark theme, an interactive technology showcase, and downloadable CV.
 
-## 🛠️ Technologies Used
+## Features
 
-- **React**: Frontend library for building user interfaces
-- **Vite**: Next-generation frontend tooling
-- **Tailwind CSS**: Utility-first CSS framework for styling
-- **Framer Motion**: Animation library for React
-- **Hero Icons**: Beautiful hand-crafted SVG icons
-- **Context API**: For theme management (dark/light mode)
+- Responsive layout for mobile, tablet, and desktop devices
+- Light and dark themes with automatic system preference detection
+- Scroll-aware navigation and mobile menu
+- Animated hero introduction and rotating professional roles
+- Orbiting frontend, backend, and development-tool showcases
+- Flip-style project cards with code and demo links
+- Paginated featured-project gallery
+- Direct email, phone, GitHub, and LinkedIn contact actions
+- Downloadable CV
 
-## 🚀 Key Components
+## Tech Stack
 
-- **Navbar**: Responsive navigation with mobile menu and theme toggle
-- **Skills Section**: Interactive skill showcase with orbiting animation
-- **Projects Gallery**: Showcase of personal projects with filtering options
-- **Contact Form**: Interactive contact section
-- **CV Download**: Direct CV download functionality
+- React 19
+- Vite 8
+- React Router
+- Tailwind CSS
+- Framer Motion
+- React Three Fiber and Drei
+- Three.js
+- Heroicons
+- D3
+- React Globe
+- EmailJS
 
-## 🎨 Design Features
+## Project Structure
 
-- Custom color schemes for both light and dark modes
-- Smooth scrolling navigation
-- Backdrop blur effects
-- Micro-interactions for enhanced user experience
-- Responsive typography
-- Modern glass-morphism effects
+```text
+src/
+├── assets/          # Images, icons, and CV
+├── components/
+│   ├── about/       # About and orbiting technology components
+│   ├── contact/     # Contact methods
+│   ├── hero/        # Hero introduction
+│   ├── projects/    # Project gallery and project cards
+│   └── skills/      # Skills and orbiting technology display
+├── context/         # Theme context and provider
+├── App.jsx          # Application composition
+└── main.jsx         # React entry point
+```
 
-## 🔧 Setup and Installation
+## Getting Started
 
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/vincenttwizere/p-portifolio.git
-   ```
+### Prerequisites
 
-2. Install dependencies:
-   ```bash
-   npm install
-   ```
+- Node.js 20.19 or newer
+- npm
 
-3. Run the development server:
-   ```bash
-   npm run dev
-   ```
+### Installation
 
-4. Build for production:
-   ```bash
-   npm run build
-   ```
+Clone the repository:
 
-## 💡 Usage
+```bash
+git clone https://github.com/vincenttwizere/p-portifolio.git
+cd p-portifolio
+```
 
-- Toggle between dark and light modes using the theme switch in the navigation bar
-- Navigate through sections using the responsive navigation menu
-- Download CV directly from the navigation
-- Interact with the orbiting skills to see detailed information
-- View project details and live demos in the projects section
-- Use the contact form to get in touch
+Install dependencies:
 
-## 📱 Responsive Design
+```bash
+npm install
+```
 
-The portfolio is fully responsive with three main breakpoints:
-- Mobile: < 768px
-- Tablet: 768px - 1024px
-- Desktop: > 1024px
+Start the development server:
 
-## 🎯 Future Enhancements
+```bash
+npm run dev
+```
 
-- [ ] Add blog section
-- [ ] Implement project filtering
-- [ ] Add more interactive animations
-- [ ] Integrate with a backend for the contact form
-- [ ] Add more project showcases
+Open the local URL displayed by Vite, usually `http://localhost:5173`.
 
-## 📄 License
+## Available Scripts
 
-This project is licensed under the MIT License - see the LICENSE file for details.
+| Command | Description |
+| --- | --- |
+| `npm run dev` | Start the Vite development server |
+| `npm run build` | Create an optimized production build |
+| `npm run preview` | Preview the production build locally |
+| `npm run lint` | Run ESLint |
 
-## 👤 Contact
+## Configuration
 
-Vincent TWIZERE
-- GitHub: https://github.com/vincenttwizere
-- LinkedIn: www.linkedin.com/in/vincent-twizere-35595326a
+The project uses standard Vite environment handling. If EmailJS or other external services are added, define their credentials in a local `.env.local` file and expose only public Vite variables through the `VITE_` prefix.
+
+Environment files are excluded by Git; never commit private credentials or API secrets.
+
+## Production Build
+
+```bash
+npm run build
+npm run preview
+```
+
+The production-ready files are generated in the `dist` directory.
+
+## Deployment
+
+The project can be deployed to Vercel, Netlify, or any static hosting provider that supports Vite applications. Configure the build command as `npm run build` and the output directory as `dist`.
+
+## Contact
+
+- **Email:** [v.twizere12@gmail.com](mailto:v.twizere12@gmail.com)
+- **Phone:** [+250 786 618 907](tel:+250786618907)
+- **GitHub:** [github.com/vincenttwizere](https://github.com/vincenttwizere)
+- **LinkedIn:** [Vincent Twizere](https://www.linkedin.com/in/vincent-twizere-35595326a)
