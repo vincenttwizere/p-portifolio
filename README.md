@@ -23,7 +23,6 @@
   <img src="https://img.shields.io/badge/Tailwind_CSS-3.4-38B2AC?style=for-the-badge&amp;logo=tailwindcss&amp;logoColor=white" alt="Tailwind CSS 3.4">
   <img src="https://img.shields.io/badge/Framer_Motion-12.6-BB4B96?style=for-the-badge&amp;logo=framer&amp;logoColor=white" alt="Framer Motion 12.6">
   <img src="https://img.shields.io/badge/Three.js-0.175-000000?style=for-the-badge&amp;logo=threedotjs&amp;logoColor=white" alt="Three.js 0.175">
-  <img src="https://img.shields.io/badge/license-not_specified-lightgrey?style=for-the-badge" alt="License not specified">
   <img src="https://img.shields.io/github/last-commit/vincenttwizere/p-portifolio?style=for-the-badge&amp;color=3b82f6" alt="Last GitHub commit">
   <img src="https://img.shields.io/github/stars/vincenttwizere/p-portifolio?style=for-the-badge&amp;color=3b82f6&amp;logo=github" alt="GitHub repository stars">
 </p>
@@ -42,41 +41,38 @@
 
 ## Preview
 
+### Light Theme
+
 <p align="center">
-  <img src="docs/preview/hero.gif" alt="Animated preview of the portfolio hero section" width="960">
+  <img src="src/assets/white%20theme.png" alt="Portfolio homepage in light theme" width="960">
 </p>
 
-<table>
-  <tr>
-    <td align="center">
-      <img src="docs/preview/light.png" alt="Portfolio displayed in light mode" width="480">
-      <br>
-      <strong>Light Mode</strong>
-    </td>
-    <td align="center">
-      <img src="docs/preview/dark.png" alt="Portfolio displayed in dark mode" width="480">
-      <br>
-      <strong>Dark Mode</strong>
-    </td>
-  </tr>
-</table>
+### Dark Theme
 
 <p align="center">
-  <img src="docs/preview/mobile.png" alt="Portfolio displayed on a mobile device" width="360">
+  <img src="src/assets/dark%20theme%20%282%29.png" alt="Portfolio homepage in dark theme" width="960">
+</p>
+
+### Mobile View
+
+<p align="center">
+  <img src="src/assets/mobile%20view.png" alt="Portfolio homepage on an iPhone 14 Pro" width="393">
 </p>
 
 ## About the Project
 
-This portfolio presents my profile, technical capabilities, featured projects, and professional contact channels in a responsive single-page experience. It combines React components, Tailwind CSS design, Framer Motion transitions, and orbiting technology interfaces to present work clearly across desktop and mobile devices.
+This is my personal developer portfolio: a responsive single-page experience for presenting my profile, technical skills, featured work, CV, and professional contact channels.
+
+The interface combines React 19, Tailwind CSS, Framer Motion, and Three.js-based visual elements to create a polished experience across desktop, tablet, and mobile devices. It also includes persistent theme preferences and a mobile-friendly navigation experience.
 
 ## Features
 
-- 🎨 **UI/UX:** Responsive layouts, polished cards, smooth scrolling, mobile navigation, and glass-style visual effects
-- 🌗 **Theming:** Persistent light and dark modes with automatic system preference detection
-- 🪐 **Motion & Interaction:** Framer Motion transitions, rotating roles, orbiting technology icons, and flip-style project cards
-- 📱 **Responsive Design:** Adaptive layouts and navigation for mobile, tablet, and desktop viewports
-- 📄 **CV Download:** Direct access to the downloadable PDF curriculum vitae
-- 📬 **Contact:** Quick actions for email, GitHub, LinkedIn, and phone
+- **Responsive interface** — Optimized layouts for desktop, tablet, and mobile screens
+- **Light and dark themes** — Theme preference is stored locally for a consistent experience
+- **Interactive presentation** — Smooth animations, rotating roles, orbiting technologies, and project interactions
+- **Project showcase** — Dedicated project cards for featured work
+- **CV access** — Downloadable PDF curriculum vitae
+- **Professional contact links** — Quick access to email, LinkedIn, GitHub, and the live portfolio
 
 [Back to top ↑](#vincent-twizere---personal-portfolio)
 
@@ -122,9 +118,6 @@ This portfolio presents my profile, technical capabilities, featured projects, a
 │   ├── App.css                 # Component-level styles
 │   ├── index.css               # Global styles and Tailwind directives
 │   └── main.jsx                # React entry point
-├── docs/
-│   └── preview/
-│       └── README.md           # Screenshot and GIF capture instructions
 ├── index.html                  # HTML entry point
 ├── package.json                # Dependencies and npm scripts
 ├── tailwind.config.js          # Tailwind content, theme, and dark-mode config
@@ -193,25 +186,6 @@ The optimized build is generated in `dist/`.
 ### Netlify
 
 Deploy by selecting the repository in Netlify, using `npm run build` as the build command and `dist` as the publish directory.
-
-## Performance / Lighthouse
-
-<details>
-  <summary>View Lighthouse results</summary>
-
-  Lighthouse scores have not been recorded for this README. Run an audit on the deployed URL and replace this section with the latest Performance, Accessibility, Best Practices, and SEO scores.
-
-</details>
-
-## Roadmap
-
-- [ ] Add a dedicated About section to the main page
-- [ ] Add project category filtering
-- [ ] Add a blog section
-- [ ] Add internationalization support
-- [ ] Replace placeholder project entries with complete portfolio case studies
-
-[Back to top ↑](#vincent-twizere---personal-portfolio)
 
 ## Contact
 

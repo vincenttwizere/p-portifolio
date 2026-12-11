@@ -198,6 +198,26 @@ outline: 4px auto -webkit-focus-ring-color;
   }
 }
 
+html,
+body,
+#root {
+  width: 100%;
+  min-width: 320px;
+  min-height: 100%;
+}
+
+body {
+  display: block;
+  place-items: initial;
+}
+
+#root {
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  text-align: initial;
+}
+
 .animate-spin {
   animation: spin 1s linear infinite;
 }

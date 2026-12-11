@@ -1,5 +1,6 @@
 import { motion } from 'framer-motion';
 import profileImg from '../../assets/profile.jpg';
+import CV from '../../assets/Vincent TWIZERE Curricuum vitae.pdf';
 import { useState, useEffect } from 'react';
 import OrbitingTech from '../about/OrbitingTech';
 
@@ -30,13 +31,13 @@ const Hero = () => {
   return (
     <section id="home" className="min-h-screen flex items-center justify-center">
       <div className="container mx-auto px-4">
-        <div className="grid md:grid-cols-2 gap-96 md:[gap:28rem] lg:[gap:32rem] items-center px-0 md:px-32 lg:px-40">
+        <div className="grid md:grid-cols-2 gap-8 lg:gap-16 items-center max-w-6xl mx-auto">
           {/* Text Content */}
           <motion.div
             initial={{ opacity: 0, x: -50 }}
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.8 }}
-            className="text-center md:text-left space-y-6"
+            className="min-w-0 text-center md:text-left space-y-6"
           >
             <motion.div
               initial={{ opacity: 0, y: 20 }}
@@ -138,7 +139,7 @@ const Hero = () => {
                 View Projects
               </a>
               <a
-                href="/cv.pdf"
+                href={CV}
                 download
                 className="px-6 py-2 bg-gray-600 text-white rounded-lg hover:bg-gray-700 transition-colors"
               >
@@ -152,7 +153,7 @@ const Hero = () => {
             initial={{ opacity: 0, x: 50 }}
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.8, delay: 0.4 }}
-            className="hidden md:block relative flex items-center justify-center min-h-[300px] ml-4 mt-4"
+            className="hidden md:flex relative items-center justify-center justify-self-center w-full min-h-[300px]"
           >
             <div className="relative w-[300px] h-[300px] flex items-center justify-center">
               <img
