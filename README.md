@@ -26,38 +26,18 @@ The live portfolio is available at [vincenttwizere-portifolio.vercel.app](https:
 <table>
   <tr>
     <td align="center" width="50%">
-      <strong>Home / Hero</strong><br>
-      <img src="docs/screenshots/home.png" alt="Portfolio home and hero section">
-    </td>
-    <td align="center" width="50%">
-      <strong>Projects</strong><br>
-      <img src="docs/screenshots/projects.png" alt="Portfolio projects section">
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%">
-      <strong>About / Experience</strong><br>
-      <img src="docs/screenshots/about.png" alt="Portfolio about and experience section">
-    </td>
-    <td align="center" width="50%">
-      <strong>Contact</strong><br>
-      <img src="docs/screenshots/contact.png" alt="Portfolio contact section">
-    </td>
-  </tr>
-  <tr>
-    <td align="center" colspan="2">
-      <strong>Mobile View</strong><br>
-      <img src="docs/screenshots/mobile.png" alt="Portfolio mobile view" width="393">
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%">
       <strong>Light Theme</strong><br>
       <img src="docs/screenshots/light-theme.png" alt="Portfolio in light theme">
     </td>
     <td align="center" width="50%">
       <strong>Dark Theme</strong><br>
       <img src="docs/screenshots/dark-theme.png" alt="Portfolio in dark theme">
+    </td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2">
+      <strong>Mobile View</strong><br>
+      <img src="docs/screenshots/mobile.png" alt="Portfolio mobile view" width="393">
     </td>
   </tr>
 </table>
